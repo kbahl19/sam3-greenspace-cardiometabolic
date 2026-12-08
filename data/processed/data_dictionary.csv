@@ -1,0 +1,30 @@
+column,dtype,description,missing,min,max
+TractFIPS,object,11-digit census tract GEOID (2010 boundaries),0,,
+city,object,Study city,0,,
+latitude,float64,"Tract centroid latitude (mean of tile centers), WGS84",0,25.88,47.647
+longitude,float64,"Tract centroid longitude (mean of tile centers), WGS84",0,-122.204,-81.547
+n_tiles,int64,Number of 640x640 tiles assigned to the tract (tile center inside tract),0,2.0,2617.0
+n_tiles_built,int64,Tiles with >0.5% building or >0.5% road pixels,0,2.0,1462.0
+vegetation_pct,float64,Mean SAM3 vegetation coverage across all tract tiles (% of pixels),0,0.0,56.454
+road_pct,float64,Mean SAM3 road coverage across all tract tiles (%),0,1.305,20.039
+building_pct,float64,Mean SAM3 building coverage across all tract tiles (%),0,0.396,37.285
+vegetation_pct_built,float64,"Vegetation coverage, mean over built tiles only (Table S9)",0,0.0,62.799
+road_pct_built,float64,"Road coverage, mean over built tiles only (Table S9)",0,2.186,20.039
+building_pct_built,float64,"Building coverage, mean over built tiles only (Table S9)",0,0.932,37.285
+CHD,float64,"CDC PLACES 2021 crude prevalence of coronary heart disease, adults 18+ (%)",0,0.8,19.1
+Stroke,float64,CDC PLACES 2021 crude prevalence of stroke (%),0,0.5,14.4
+CKD,float64,CDC PLACES 2021 crude prevalence of chronic kidney disease (%),0,0.7,10.3
+CHD_2022,float64,CDC PLACES 2022 crude prevalence of CHD (%),0,0.9,18.3
+Stroke_2022,float64,CDC PLACES 2022 crude prevalence of stroke (%),0,0.5,14.0
+CKD_2022,float64,CDC PLACES 2022 crude prevalence of CKD (%),0,0.7,9.8
+MedIncome,float64,"ACS 2014-2018 median household income, USD (B19013_001)",0,3998.0,223634.0
+MedAge,float64,"ACS median age, years (B01002_001)",0,13.5,67.1
+TotalPop,int64,ACS total population (B01003_001),0,107.0,20553.0
+Pct_Male,float64,ACS % male (B01001_002 / B01001_001),0,30.329,78.082
+Pct_NH_Black,float64,ACS % non-Hispanic Black (B03002_004 / B03002_001),0,0.0,100.0
+Pct_Hispanic,float64,ACS % Hispanic or Latino (B03002_012 / B03002_001),0,0.0,100.0
+Pct_Poverty,float64,"ACS % below the poverty level, of the population for whom poverty status is determined (B17001_002 / B17001_001)",0,0.0,89.16
+Pct_LessThanHS,float64,ACS % of adults 25+ without a high school diploma (B15003_002-016 / B15003_001),0,0.0,61.503
+Pct_RenterOccupied,float64,ACS % renter-occupied housing units (B25003_003 / B25003_001),0,0.822,100.0
+ALAND_2010_m2,int64,"Tract land area, 2010 Census Gazetteer (square meters)",0,224907.0,181087087.0
+log_land_area_km2,float64,Natural log of land area in km² (sensitivity covariate),0,-1.492,5.199

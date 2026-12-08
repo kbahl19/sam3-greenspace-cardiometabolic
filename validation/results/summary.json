@@ -1,0 +1,36 @@
+{
+ "tiles": 50,
+ "not_usable": 0,
+ "zero_detection": [
+  {
+   "sample_id": "rv_02",
+   "class": "vegetation",
+   "ref_pct": 2.56494140625,
+   "sam3_pct": 0.0
+  },
+  {
+   "sample_id": "rv_13",
+   "class": "vegetation",
+   "ref_pct": 0.983642578125,
+   "sam3_pct": 0.0
+  },
+  {
+   "sample_id": "rv_27",
+   "class": "vegetation",
+   "ref_pct": 12.620605468750002,
+   "sam3_pct": 0.0
+  },
+  {
+   "sample_id": "rv_45",
+   "class": "vegetation",
+   "ref_pct": 8.72705078125,
+   "sam3_pct": 0.0
+  },
+  {
+   "sample_id": "rv_50",
+   "class": "vegetation",
+   "ref_pct": 2.232666015625,
+   "sam3_pct": 0.0
+  }
+ ]
+}

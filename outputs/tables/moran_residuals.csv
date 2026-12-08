@@ -1,0 +1,7 @@
+outcome,model,moran_I,p_sim_one_sided,permutations
+CHD,main_effects,0.1210663142744274,0.001,999
+CHD,interaction,0.1231084610553321,0.001,999
+Stroke,main_effects,0.12772774597659636,0.001,999
+Stroke,interaction,0.13053018857661441,0.001,999
+CKD,main_effects,0.11181684738683974,0.001,999
+CKD,interaction,0.11429297419372243,0.001,999

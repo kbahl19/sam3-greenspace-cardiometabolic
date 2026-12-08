@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Code and data for: Vegetation, Building Coverage, and Cardiometabolic Disease: A Satellite Image Segmentation Study in Seven U.S. Cities"
+type: software
+authors:
+  - family-names: "Bahl"
+    given-names: "Karan"
+    affiliation: "University School, Hunting Valley, Ohio, USA; Cardiovascular Research Institute, Case Western Reserve University"
+  - family-names: "Zhang"
+    given-names: "Tong"
+    affiliation: "Cardiovascular Research Institute, Case Western Reserve University"
+  - family-names: "Ponnana"
+    given-names: "Sai Rahul"
+    affiliation: "Cardiovascular Research Institute, Case Western Reserve University"
+  - family-names: "Dazard"
+    given-names: "Jean-Eudes"
+    affiliation: "Cardiovascular Research Institute, Case Western Reserve University"
+  - family-names: "Sirasapalli"
+    given-names: "Santosh Kumar"
+    affiliation: "Harrington Heart and Vascular Institute, University Hospitals Cleveland Medical Center"
+  - family-names: "Khraishah"
+    given-names: "Haitham"
+    affiliation: "Harrington Heart and Vascular Institute, University Hospitals Cleveland Medical Center; Department of Medicine, Case Western Reserve University School of Medicine"
+  - family-names: "Dong"
+    given-names: "Weichuan"
+    affiliation: "Houston Methodist DeBakey Heart and Vascular Center"
+  - family-names: "Al-Kindi"
+    given-names: "Sadeer"
+    affiliation: "Houston Methodist DeBakey Heart and Vascular Center"
+  - family-names: "Deo"
+    given-names: "Salil V."
+    affiliation: "Cardiovascular Research Institute, Case Western Reserve University"
+  - family-names: "Rajagopalan"
+    given-names: "Sanjay"
+    affiliation: "Cardiovascular Research Institute, Case Western Reserve University; Harrington Heart and Vascular Institute, University Hospitals Cleveland Medical Center"
+  - family-names: "Chen"
+    given-names: "Zhuo"
+    affiliation: "Cardiovascular Research Institute, Case Western Reserve University"
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
+keywords:
+  - built environment
+  - satellite imagery
+  - SAM3
+  - cardiometabolic disease
+  - CDC PLACES

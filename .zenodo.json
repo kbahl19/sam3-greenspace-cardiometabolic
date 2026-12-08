@@ -1,0 +1,61 @@
+{
+  "title": "Code and data for: Vegetation, Building Coverage, and Cardiometabolic Disease: A Satellite Image Segmentation Study in Seven U.S. Cities",
+  "upload_type": "software",
+  "description": "Analysis code and tract-level dataset (787 U.S. census tracts, 7 cities) linking SAM3-segmented satellite built-environment features (vegetation, roads, buildings) to CDC PLACES prevalence of coronary heart disease, stroke, and chronic kidney disease. Satellite imagery is not redistributed; tile-level segmentation output is included so all analyses reproduce.",
+  "creators": [
+    {
+      "name": "Bahl, Karan",
+      "affiliation": "University School, Hunting Valley, Ohio, USA; Cardiovascular Research Institute, Case Western Reserve University"
+    },
+    {
+      "name": "Zhang, Tong",
+      "affiliation": "Cardiovascular Research Institute, Case Western Reserve University"
+    },
+    {
+      "name": "Ponnana, Sai Rahul",
+      "affiliation": "Cardiovascular Research Institute, Case Western Reserve University"
+    },
+    {
+      "name": "Dazard, Jean-Eudes",
+      "affiliation": "Cardiovascular Research Institute, Case Western Reserve University"
+    },
+    {
+      "name": "Sirasapalli, Santosh Kumar",
+      "affiliation": "Harrington Heart and Vascular Institute, University Hospitals Cleveland Medical Center"
+    },
+    {
+      "name": "Khraishah, Haitham",
+      "affiliation": "Harrington Heart and Vascular Institute, University Hospitals Cleveland Medical Center; Department of Medicine, Case Western Reserve University School of Medicine"
+    },
+    {
+      "name": "Dong, Weichuan",
+      "affiliation": "Houston Methodist DeBakey Heart and Vascular Center"
+    },
+    {
+      "name": "Al-Kindi, Sadeer",
+      "affiliation": "Houston Methodist DeBakey Heart and Vascular Center"
+    },
+    {
+      "name": "Deo, Salil V.",
+      "affiliation": "Cardiovascular Research Institute, Case Western Reserve University"
+    },
+    {
+      "name": "Rajagopalan, Sanjay",
+      "affiliation": "Cardiovascular Research Institute, Case Western Reserve University; Harrington Heart and Vascular Institute, University Hospitals Cleveland Medical Center"
+    },
+    {
+      "name": "Chen, Zhuo",
+      "affiliation": "Cardiovascular Research Institute, Case Western Reserve University"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "built environment",
+    "satellite imagery",
+    "SAM3",
+    "cardiometabolic disease",
+    "CDC PLACES",
+    "greenspace"
+  ],
+  "version": "1.0.0"
+}

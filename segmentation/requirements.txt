@@ -1,0 +1,7 @@
+segment-geospatial[samgeo3]==1.2.1
+torch>=2.7,<2.8
+huggingface_hub
+pillow
+numpy
+pandas
+pyarrow
