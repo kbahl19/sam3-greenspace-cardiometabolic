@@ -1,7 +1,7 @@
 {
   "title": "Code and data for: Vegetation, Building Coverage, and Cardiometabolic Disease: A Satellite Image Segmentation Study in Seven U.S. Cities",
   "upload_type": "software",
-  "description": "Analysis code and tract-level dataset (787 U.S. census tracts, 7 cities) linking SAM3-segmented satellite built-environment features (vegetation, roads, buildings) to CDC PLACES prevalence of coronary heart disease, stroke, and chronic kidney disease. Satellite imagery is not redistributed; tile-level segmentation output is included so all analyses reproduce.",
+  "description": "Analysis code and tract-level dataset (787 U.S. census tracts, 7 cities) linking SAM3-segmented satellite built-environment features (vegetation, roads, buildings) to CDC PLACES prevalence of coronary heart disease, stroke, and chronic kidney disease.",
   "creators": [
     {
       "name": "Bahl, Karan",
